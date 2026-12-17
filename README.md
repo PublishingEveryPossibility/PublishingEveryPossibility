@@ -6,6 +6,8 @@ I build interactive web applications with **Vue 3** and use **Python** to study 
 
 **Open to front-end and full-stack roles** · Maryland · Remote or relocation
 
+[Explore projects and live demos](https://publishingeverypossibility.com/projects/) · [Play Bucket O’ Pops](https://publishingeverypossibility.com/projects/bucket-o-pops/)
+
 ## Featured projects
 
 | Project | What to explore |
