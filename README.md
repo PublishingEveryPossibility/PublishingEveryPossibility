@@ -1,33 +1,32 @@
-# Josiah Walker · Projects and labs
+![Publishing Every Possibility — Josiah Walker, front-end developer](portfolio-header.svg)
 
-I build interactive applications with Vue and use Python to study how models make decisions. These projects bring together my work in front-end development, data analytics and applied AI.
+# Josiah Walker
 
-## Applied energy research
+I build interactive web applications with **Vue 3** and use **Python** to study how models make decisions. My work at Publishing Every Possibility connects interface design, full-stack development and applied research.
 
-- [Clean Energy Paint](https://github.com/PublishingEveryPossibility/Clean-Energy-Paint) — Compare solar coatings with conventional rooftop PV in a ten-year Ethiopia simulation using Python, geospatial data and daily battery accounting.
+**Open to front-end and full-stack roles** · Maryland · Remote or relocation
 
-## Front-end applications
+## Featured projects
 
-- [Bucket O’ Pops](https://github.com/PublishingEveryPossibility/Bucket-O-Pops-CardGame) — Match pairs on a shuffled board with reactive scoring and a restart control.
+| Project | What to explore |
+| --- | --- |
+| [Bucket O’ Pops](https://github.com/PublishingEveryPossibility/Bucket-O-Pops-CardGame) | Follow a card flip through Vue’s reactive state, pair matching and win animation. |
+| [Clean Energy Paint](https://github.com/PublishingEveryPossibility/Clean-Energy-Paint) | Compare ten years of simulated electricity supply in Ethiopia. See how pavement assumptions change the result. |
+| [Bias Detection](https://github.com/PublishingEveryPossibility/Bias-Detection-Exercise) | Examine why reweighting a classifier narrowed one gender disparity while widening another. |
+| [Monte Carlo Localization](https://github.com/PublishingEveryPossibility/Monte_Carlo_Localization) | Estimate a robot’s position using five simulated distance readings and 100 candidate positions. |
+
+## Tools I use
+
+**Front end** · Vue 3, JavaScript, Tailwind CSS, Vite  
+**Back end** · Node.js, Express, MySQL, SQL Server  
+**Data and modeling** · Python, pandas, NumPy, scikit-learn, Jupyter
+
+## More projects and labs
+
 - [Anagram Hunt and Math Facts](https://github.com/PublishingEveryPossibility/MathFacts_Vue3) — Race a 60-second clock in two Vue games.
-
-## AI experiments and model interpretation
-
-- [Income classification and fairness](https://github.com/PublishingEveryPossibility/Bias-Detection-Exercise) — Compare group error rates before and after reweighting training data.
 - [Fashion-MNIST GAN](https://github.com/PublishingEveryPossibility/GAN-Generative_Adversarial_Network) — Train a generator and discriminator on clothing images.
 - [SHAP for housing predictions](https://github.com/PublishingEveryPossibility/SHAP-value) — Explore how features contribute to random forest predictions.
-
-## Predictive modeling
-
 - [Cleveland classification lab](https://github.com/PublishingEveryPossibility/Heart_Disease_PM) — Evaluate a classifier with a confusion matrix and per-class metrics.
 - [Housing regression proposal](https://github.com/PublishingEveryPossibility/Housing_Price_Prediction) — A plan for comparing a regression model with a median baseline.
-
-## Simulation and mathematics
-
-- [Monte Carlo localization](https://github.com/PublishingEveryPossibility/Monte_Carlo_Localization) — Estimate a robot’s position from five simulated distance readings.
 - [Shapley values](https://github.com/PublishingEveryPossibility/Game_Theory) — Divide a coalition’s value by averaging contributions across arrival orders.
-
-## Python exercises
-
 - [Reading Facts](https://github.com/PublishingEveryPossibility/ReadingFacts_Python) — Explore input validation and daily reading estimates in a command-line program.
-

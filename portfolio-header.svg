@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252">
+<title>Publishing Every Possibility — Josiah Walker, front-end developer</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#091126"/><stop offset="1" stop-color="#21194d"/></linearGradient>
+<radialGradient id="sphere" cx="28%" cy="18%" r="87%"><stop stop-color="#adf5ff"/><stop offset=".3" stop-color="#48a3fe"/><stop offset=".7" stop-color="#7047ec"/><stop offset="1" stop-color="#191747"/></radialGradient>
+</defs>
+<rect width="1200" height="252" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="#797ed2" opacity=".4" transform="rotate(-22 977 126)"><ellipse cx="977" cy="126" rx="344" ry="131"/><ellipse cx="977" cy="126" rx="294" ry="86"/></g>
+<circle cx="977" cy="126" r="87" fill="url(#sphere)"/>
+<g transform="rotate(-22 977 126)" fill="none" stroke="#cceaff" stroke-width="5"><path d="M890 99 C710 111 752 157 977 157 C1202 157 1244 111 1064 99"/></g>
+<g fill="#c4e6ff"><circle cx="756" cy="59" r="4"/><circle cx="809" cy="130" r="2"/><circle cx="1142" cy="176" r="4"/><circle cx="1096" cy="218" r="2"/><circle cx="810" cy="222" r="6"/></g>
+<g font-family="Arial, sans-serif"><text x="54" y="65" font-size="22" letter-spacing="5" fill="#91d9ff">PUBLISHING EVERY POSSIBILITY</text><text x="50" y="150" font-size="80" font-weight="700" fill="white">Josiah Walker</text><text x="55" y="206" font-size="31" fill="#d6daff">Front-end development · Applied AI</text></g></svg>
