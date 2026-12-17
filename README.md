@@ -2,6 +2,10 @@
 
 I build interactive applications with Vue and use Python to study how models make decisions. These projects bring together my work in front-end development, data analytics and applied AI.
 
+## Applied energy research
+
+- [Clean Energy Paint](https://github.com/PublishingEveryPossibility/Clean-Energy-Paint) — Compare solar coatings with conventional rooftop PV in a ten-year Ethiopia simulation using Python, geospatial data and daily battery accounting.
+
 ## Front-end applications
 
 - [Bucket O’ Pops](https://github.com/PublishingEveryPossibility/Bucket-O-Pops-CardGame) — Match pairs on a shuffled board with reactive scoring and a restart control.
@@ -26,3 +30,4 @@ I build interactive applications with Vue and use Python to study how models mak
 ## Python exercises
 
 - [Reading Facts](https://github.com/PublishingEveryPossibility/ReadingFacts_Python) — Explore input validation and daily reading estimates in a command-line program.
+
