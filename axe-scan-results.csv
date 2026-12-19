@@ -1,0 +1,57 @@
+date,state,device,viewport_width,document_scroll_width,passing_rules,violating_rules,incomplete_rules,manual_review_rule_ids,page_errors
+2026-12-19,/build/,desktop,1440,1440,36,0,1,color-contrast,0
+2026-12-19,/product/,desktop,1440,1440,37,0,1,color-contrast,0
+2026-12-19,/,desktop,1440,1440,39,0,2,color-contrast;label-content-name-mismatch,0
+2026-12-19,/product/ Dev[Space] pre-order,desktop,1440,1440,47,0,1,color-contrast,0
+2026-12-19,/ slideshow,desktop,1440,1440,39,0,2,color-contrast;label-content-name-mismatch,0
+2026-12-19,/product/ Tailored Solutions pre-order,desktop,1440,1440,47,0,1,color-contrast,0
+2026-12-19,/product/ Next Role pre-order,desktop,1440,1440,47,0,1,color-contrast,0
+2026-12-19,/product/ Review Link pre-order,desktop,1440,1440,47,0,1,color-contrast,0
+2026-12-19,/product/ intro,desktop,1440,1440,18,0,0,,0
+2026-12-19,/sample-bias/,desktop,1440,1440,31,0,0,,0
+2026-12-19,/projects/bucket-o-pops/,desktop,1440,1440,33,0,0,,0
+2026-12-19,/projects/,desktop,1440,1440,32,0,0,,0
+2026-12-19,/projects/bucket-o-pops/ mismatch,desktop,1440,1440,33,0,0,,0
+2026-12-19,/projects/bias-detection/,desktop,1440,1440,40,0,0,,0
+2026-12-19,/projects/anagram-hunt/,desktop,1440,1440,36,0,0,,0
+2026-12-19,/projects/math-facts/,desktop,1440,1440,37,0,0,,0
+2026-12-19,/projects/bias-detection/ race,desktop,1440,1440,40,0,0,,0
+2026-12-19,/projects/math-facts/ untimed play,desktop,1440,1440,42,0,0,,0
+2026-12-19,/projects/anagram-hunt/ untimed play,desktop,1440,1440,42,0,0,,0
+2026-12-19,/projects/math-facts/ results,desktop,1440,1440,36,0,0,,0
+2026-12-19,/projects/anagram-hunt/ results,desktop,1440,1440,36,0,0,,0
+2026-12-19,/projects/clean-energy-paint/,desktop,1440,1440,39,0,0,,0
+2026-12-19,/projects/monte-carlo/,desktop,1440,1440,39,0,1,color-contrast,0
+2026-12-19,/projects/clean-energy-paint/ year 10,desktop,1440,1440,39,0,0,,0
+2026-12-19,/projects/monte-carlo/ weight,desktop,1440,1440,39,0,1,color-contrast,0
+2026-12-19,/build/,mobile,320,320,36,0,1,color-contrast,0
+2026-12-19,/product/,mobile,320,320,37,0,1,color-contrast,0
+2026-12-19,/,mobile,320,320,39,0,2,color-contrast;label-content-name-mismatch,0
+2026-12-19,/product/ Dev[Space] pre-order,mobile,320,320,47,0,1,color-contrast,0
+2026-12-19,/ slideshow,mobile,320,320,39,0,2,color-contrast;label-content-name-mismatch,0
+2026-12-19,/product/ Tailored Solutions pre-order,mobile,320,320,47,0,1,color-contrast,0
+2026-12-19,/product/ Next Role pre-order,mobile,320,320,47,0,1,color-contrast,0
+2026-12-19,/product/ Review Link pre-order,mobile,320,320,47,0,1,color-contrast,0
+2026-12-19,/product/ intro,mobile,320,320,18,0,0,,0
+2026-12-19,/sample-bias/,mobile,320,320,31,0,0,,0
+2026-12-19,/projects/bucket-o-pops/,mobile,320,320,33,0,0,,0
+2026-12-19,/projects/,mobile,320,320,32,0,0,,0
+2026-12-19,/projects/bucket-o-pops/ mismatch,mobile,320,320,33,0,0,,0
+2026-12-19,/projects/anagram-hunt/,mobile,320,320,36,0,0,,0
+2026-12-19,/projects/bias-detection/,mobile,320,320,40,0,0,,0
+2026-12-19,/projects/math-facts/,mobile,320,320,37,0,0,,0
+2026-12-19,/projects/anagram-hunt/ untimed play,mobile,320,320,42,0,0,,0
+2026-12-19,/projects/bias-detection/ race,mobile,320,320,40,0,0,,0
+2026-12-19,/projects/math-facts/ untimed play,mobile,320,320,42,0,0,,0
+2026-12-19,/projects/anagram-hunt/ results,mobile,320,320,36,0,0,,0
+2026-12-19,/projects/math-facts/ results,mobile,320,320,36,0,0,,0
+2026-12-19,/projects/monte-carlo/,mobile,320,320,39,0,1,color-contrast,0
+2026-12-19,/projects/clean-energy-paint/,mobile,320,320,39,0,0,,0
+2026-12-19,/projects/monte-carlo/ weight,mobile,320,320,39,0,1,color-contrast,0
+2026-12-19,/projects/clean-energy-paint/ year 10,mobile,320,320,39,0,0,,0
+2026-12-19,/ autoplay slideshow,desktop,1440,1440,39,0,2,color-contrast;label-content-name-mismatch,0
+2026-12-19,/product/ autoplay intro,desktop,1440,1440,18,0,0,,0
+2026-12-19,/product/ autoplay completed + replay skipped,desktop,1440,1440,37,0,1,color-contrast,0
+2026-12-19,/ autoplay slideshow,mobile,320,320,39,0,2,color-contrast;label-content-name-mismatch,0
+2026-12-19,/product/ autoplay intro,mobile,320,320,18,0,0,,0
+2026-12-19,/product/ autoplay completed + replay skipped,mobile,320,320,37,0,1,color-contrast,0

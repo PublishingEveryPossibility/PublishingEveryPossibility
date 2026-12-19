@@ -1,0 +1,7 @@
+date,route,device,baseline_performance,baseline_accessibility,baseline_lcp_seconds,baseline_cls,baseline_payload_mib,refactored_performance,refactored_accessibility,refactored_best_practices,refactored_seo,refactored_lcp_seconds,refactored_cls,refactored_payload_mib,baseline_environment,refactored_environment
+2026-12-19,/,mobile,95,96,1.63,0.024,6.41,95,100,100,100,2.65,0,0.31,public deployment (previous),local production build
+2026-12-19,/,desktop,95,96,0.77,0,6.41,100,100,100,100,0.61,0,0.415,public deployment (previous),local production build
+2026-12-19,/product/,mobile,76,100,2.26,0.36,8.66,96,100,100,100,2.55,0,1.607,public deployment (previous),local production build
+2026-12-19,/product/,desktop,79,100,0.63,0.264,8.66,100,100,100,100,0.56,0,1.605,public deployment (previous),local production build
+2026-12-19,/projects/,mobile,98,100,1.16,0.024,1.46,98,100,100,100,2.1,0,0.227,public deployment (previous),local production build
+2026-12-19,/projects/,desktop,95,100,0.5,0.014,1.46,100,100,100,100,0.47,0,0.227,public deployment (previous),local production build
