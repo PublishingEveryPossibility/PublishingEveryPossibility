@@ -1,0 +1,7 @@
+date,timestamp_utc,route,device,tested_url,baseline_performance,baseline_accessibility,baseline_payload_mib,local_performance,local_accessibility,live_performance,live_accessibility,live_best_practices,live_seo,live_lcp_seconds,live_cls,live_payload_mib,live_speed_index_seconds,live_tbt_ms,lighthouse_version
+2026-12-19,2026-12-19T09:17:48.748Z,/,mobile,https://publishingeverypossibility.com/,95,96,6.41,95,100,96,100,100,100,1.389,0,0.168,5.327,55,12.2.1
+2026-12-19,2026-12-19T09:18:03.637Z,/,desktop,https://publishingeverypossibility.com/,95,96,6.41,100,100,92,100,100,100,0.606,0,0.273,3.265,0,12.2.1
+2026-12-19,2026-12-19T09:18:20.119Z,/product/,mobile,https://publishingeverypossibility.com/product/,76,100,8.66,96,100,96,100,100,100,1.541,0,1.475,5.004,56,12.2.1
+2026-12-19,2026-12-19T09:18:34.504Z,/product/,desktop,https://publishingeverypossibility.com/product/,79,100,8.66,100,100,95,100,100,100,0.48,0,1.472,2.351,0,12.2.1
+2026-12-19,2026-12-19T09:18:49.511Z,/projects/,mobile,https://publishingeverypossibility.com/projects/,98,100,1.46,98,100,97,100,100,100,1.275,0,0.084,4.474,9.5,12.2.1
+2026-12-19,2026-12-19T09:19:03.491Z,/projects/,desktop,https://publishingeverypossibility.com/projects/,95,100,1.46,100,100,97,100,100,100,0.472,0,0.084,1.792,0,12.2.1

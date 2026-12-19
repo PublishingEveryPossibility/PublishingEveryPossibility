@@ -1,0 +1,57 @@
+date,environment,state,device,viewport_width,document_scroll_width,passing_rules,violating_rules,incomplete_rules,manual_review_rule_ids,page_errors,main_landmarks
+2026-12-19,public deployment,/build/,desktop,1440,1440,36,0,1,color-contrast,0,1
+2026-12-19,public deployment,/product/,desktop,1440,1440,37,0,1,color-contrast,0,1
+2026-12-19,public deployment,/,desktop,1440,1440,39,0,2,color-contrast;label-content-name-mismatch,0,1
+2026-12-19,public deployment,/product/ Dev[Space] pre-order,desktop,1440,1440,47,0,1,color-contrast,0,1
+2026-12-19,public deployment,/product/ Tailored Solutions pre-order,desktop,1440,1440,47,0,1,color-contrast,0,1
+2026-12-19,public deployment,/product/ Next Role pre-order,desktop,1440,1440,47,0,1,color-contrast,0,1
+2026-12-19,public deployment,/ slideshow,desktop,1440,1440,39,0,2,color-contrast;label-content-name-mismatch,0,1
+2026-12-19,public deployment,/product/ Review Link pre-order,desktop,1440,1440,47,0,1,color-contrast,0,1
+2026-12-19,public deployment,/product/ intro,desktop,1440,1440,18,0,0,,0,1
+2026-12-19,public deployment,/sample-bias/,desktop,1440,1440,31,0,0,,0,1
+2026-12-19,public deployment,/projects/bucket-o-pops/,desktop,1440,1440,33,0,0,,0,1
+2026-12-19,public deployment,/projects/,desktop,1440,1440,32,0,0,,0,1
+2026-12-19,public deployment,/projects/bucket-o-pops/ mismatch,desktop,1440,1440,33,0,0,,0,1
+2026-12-19,public deployment,/projects/bias-detection/,desktop,1440,1440,40,0,0,,0,1
+2026-12-19,public deployment,/projects/bias-detection/ race,desktop,1440,1440,40,0,0,,0,1
+2026-12-19,public deployment,/projects/math-facts/,desktop,1440,1440,37,0,0,,0,1
+2026-12-19,public deployment,/projects/anagram-hunt/,desktop,1440,1440,36,0,0,,0,1
+2026-12-19,public deployment,/projects/math-facts/ untimed play,desktop,1440,1440,42,0,0,,0,1
+2026-12-19,public deployment,/projects/anagram-hunt/ untimed play,desktop,1440,1440,42,0,0,,0,1
+2026-12-19,public deployment,/projects/math-facts/ results,desktop,1440,1440,36,0,0,,0,1
+2026-12-19,public deployment,/projects/anagram-hunt/ results,desktop,1440,1440,36,0,0,,0,1
+2026-12-19,public deployment,/projects/clean-energy-paint/,desktop,1440,1440,39,0,0,,0,1
+2026-12-19,public deployment,/projects/monte-carlo/,desktop,1440,1440,39,0,1,color-contrast,0,1
+2026-12-19,public deployment,/projects/monte-carlo/ weight,desktop,1440,1440,39,0,1,color-contrast,0,1
+2026-12-19,public deployment,/projects/clean-energy-paint/ year 10,desktop,1440,1440,39,0,0,,0,1
+2026-12-19,public deployment,/product/,mobile,320,320,37,0,1,color-contrast,0,1
+2026-12-19,public deployment,/build/,mobile,320,320,36,0,1,color-contrast,0,1
+2026-12-19,public deployment,/,mobile,320,320,39,0,2,color-contrast;label-content-name-mismatch,0,1
+2026-12-19,public deployment,/product/ Dev[Space] pre-order,mobile,320,320,47,0,1,color-contrast,0,1
+2026-12-19,public deployment,/product/ Tailored Solutions pre-order,mobile,320,320,47,0,1,color-contrast,0,1
+2026-12-19,public deployment,/ slideshow,mobile,320,320,39,0,2,color-contrast;label-content-name-mismatch,0,1
+2026-12-19,public deployment,/product/ Next Role pre-order,mobile,320,320,47,0,1,color-contrast,0,1
+2026-12-19,public deployment,/product/ Review Link pre-order,mobile,320,320,47,0,1,color-contrast,0,1
+2026-12-19,public deployment,/product/ intro,mobile,320,320,18,0,0,,0,1
+2026-12-19,public deployment,/sample-bias/,mobile,320,320,31,0,0,,0,1
+2026-12-19,public deployment,/projects/bucket-o-pops/,mobile,320,320,33,0,0,,0,1
+2026-12-19,public deployment,/projects/,mobile,320,320,32,0,0,,0,1
+2026-12-19,public deployment,/projects/bucket-o-pops/ mismatch,mobile,320,320,33,0,0,,0,1
+2026-12-19,public deployment,/projects/bias-detection/,mobile,320,320,40,0,0,,0,1
+2026-12-19,public deployment,/projects/bias-detection/ race,mobile,320,320,40,0,0,,0,1
+2026-12-19,public deployment,/projects/anagram-hunt/,mobile,320,320,36,0,0,,0,1
+2026-12-19,public deployment,/projects/math-facts/,mobile,320,320,37,0,0,,0,1
+2026-12-19,public deployment,/projects/math-facts/ untimed play,mobile,320,320,42,0,0,,0,1
+2026-12-19,public deployment,/projects/anagram-hunt/ untimed play,mobile,320,320,42,0,0,,0,1
+2026-12-19,public deployment,/projects/math-facts/ results,mobile,320,320,36,0,0,,0,1
+2026-12-19,public deployment,/projects/anagram-hunt/ results,mobile,320,320,36,0,0,,0,1
+2026-12-19,public deployment,/projects/monte-carlo/,mobile,320,320,39,0,1,color-contrast,0,1
+2026-12-19,public deployment,/projects/clean-energy-paint/,mobile,320,320,39,0,0,,0,1
+2026-12-19,public deployment,/projects/monte-carlo/ weight,mobile,320,320,39,0,1,color-contrast,0,1
+2026-12-19,public deployment,/projects/clean-energy-paint/ year 10,mobile,320,320,39,0,0,,0,1
+2026-12-19,public deployment,/ autoplay slideshow,desktop,1440,1440,39,0,2,color-contrast;label-content-name-mismatch,0,1
+2026-12-19,public deployment,/product/ autoplay intro,desktop,1440,1440,18,0,0,,0,1
+2026-12-19,public deployment,/product/ autoplay completed + replay skipped,desktop,1440,1440,37,0,1,color-contrast,0,1
+2026-12-19,public deployment,/ autoplay slideshow,mobile,320,320,39,0,2,color-contrast;label-content-name-mismatch,0,1
+2026-12-19,public deployment,/product/ autoplay intro,mobile,320,320,18,0,0,,0,1
+2026-12-19,public deployment,/product/ autoplay completed + replay skipped,mobile,320,320,37,0,1,color-contrast,0,1

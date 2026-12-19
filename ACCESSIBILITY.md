@@ -1,5 +1,9 @@
 # Publishing Every Possibility — accessibility and performance refactor
-**Date:** December 19, 2026 | **Build:** local production build from the supplied index.zip | **Deployment:** not performed. | **Revision:** restored original automatic motion and continuous countdown.
+**Date:** December 19, 2026 | **Build:** local production build from the supplied index.zip | **Deployment:** verified December 19, 2026; see [live deployment validation](LIVE-VALIDATION.md). | **Revision:** restored original automatic motion and continuous countdown.
+
+## Live deployment update
+
+On December 19, 2026, the final build was verified on the public website. All six live Lighthouse runs achieved 100 accessibility, best practices and SEO; all 56 automated live scan states had zero detected axe-core violations. See [live deployment results](LIVE-VALIDATION.md), [live Lighthouse score data](lighthouse-live-scores.csv) and [live axe scan results](axe-live-scan-results.csv). The local results below are retained as the engineering test record. Manual conformance testing remains open.
 
 ## Scope and conformance target
 
@@ -72,7 +76,8 @@ All six local runs of the restored-animation build scored 100 accessibility, bes
 - [ ] Review artwork descriptions with the owner and verify gradient/image contrast and icon visibility in all states. Verify meaning conveyed by charts without relying on color.
 - [ ] Check automatic and replayed animation for flashing risk, audio absence and equivalent visual description in both orientations; verify the reduced-motion preference prevents automatic playback.
 - [ ] Test with physical touch devices; target sizing, reflow and orientation.
-- [ ] Verify deployment and repeat Lighthouse and accessibility tests on the live site. Review privacy, links and any new features not present in the supplied build.
+- [x] Verify deployment and repeat Lighthouse and automated accessibility tests on the live site ([results](LIVE-VALIDATION.md)).
+- [ ] Review privacy, links and any new features not present in the supplied build.
 
 ## Deployment
 
@@ -80,6 +85,6 @@ All six local runs of the restored-animation build scored 100 accessibility, bes
 2. Extract the **source** package into a private local development folder; run npm ci and npm run dev for editing.
 3. In GreenGeeks cPanel, identify the domain document root before uploading the **deployment** package. Extract its contents so index.html is directly in that root; do not upload the source or node_modules.
 4. Keep existing unrelated configuration files and domains intact; remove the uploaded ZIP after extraction. Verify routes, assets and interactive states in a private browser window.
-5. Run Lighthouse on the deployed site again and complete the manual checklist.
+5. Live Lighthouse and automated interaction rechecks were completed December 19, 2026. Complete the remaining manual checklist.
 
 Build note: the local isolated environment blocks a legacy Vue CLI dependency's network-interface discovery; the game was built using a process-local fallback for that OS call, not a modification to production source. Vue CLI also warned about retained unused original image files and outdated Browserslist data. Original assets remain in the package for compatibility; these files are not fetched during the measured initial page views.

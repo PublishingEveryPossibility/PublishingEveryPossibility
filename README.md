@@ -10,21 +10,22 @@ I build interactive web applications with **Vue 3** and use **Python** to study 
 
 ## Portfolio accessibility & performance
 
-I evaluated my refactored Vue portfolio using Lighthouse, axe-core and Playwright across mobile, desktop and interactive states.
+My deployed Vue portfolio was evaluated using Lighthouse, axe-core and Playwright across mobile, desktop and interactive states.
 
-| Page | Mobile performance | Desktop performance | Accessibility (mobile / desktop) |
+| Live page | Mobile performance | Desktop performance | Accessibility (mobile / desktop) |
 | --- | ---: | ---: | ---: |
-| Home | 95 | 100 | 100 / 100 |
-| Products | 96 | 100 | 100 / 100 |
-| Live Demos | 98 | 100 | 100 / 100 |
+| Home | 96 | 92 | 100 / 100 |
+| Products | 96 | 95 | 100 / 100 |
+| Live Demos | 97 | 97 | 100 / 100 |
 
-- **56 automated scan states** across 11 routes; zero detected axe violations. All eight unit tests passed.
-- Responsive WebP images and lazy loading reduced mobile page payload from 6.41 to 0.31 MiB on Home and 8.66 to 1.61 MiB on Products (previous deployed baseline vs. refactored local build).
+- **100/100 accessibility, best practices and SEO** in all six live Lighthouse navigation runs; zero measured layout shift.
+- **56 live automated scan states** across 11 routes; zero detected axe violations. All eight unit tests passed on the matching local build.
+- Responsive WebP images and lazy loading reduced mobile page payload by approximately 97% on Home, 83% on Products and 94% on Live Demos (previous vs. updated public deployment).
 - Keyboard navigation, focus management, reduced-motion support, accessible forms and game interactions.
 
-[Accessibility validation report](ACCESSIBILITY.md) · [Lighthouse score data](lighthouse-scores.csv) · [axe scan results](axe-scan-results.csv)
+[Live validation report](LIVE-VALIDATION.md) · [Live Lighthouse score data](lighthouse-live-scores.csv) · [Live axe scan results](axe-live-scan-results.csv) · [Accessibility refactor documentation](ACCESSIBILITY.md)
 
-*Results measured December 19, 2026 against the refactored local production build. Live-deployment rechecks and manual assistive-technology evaluation remain necessary; automated results are not a Section 508 conformance certification.*
+*Measured December 19, 2026 on the public deployment. These are lab-based automated results; manual assistive-technology evaluation remains necessary before claiming full Section 508 conformance.*
 
 ## Featured projects
 
